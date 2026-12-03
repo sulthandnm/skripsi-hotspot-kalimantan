@@ -1,0 +1,35 @@
+{
+  "data_root": "data/processed",
+  "period": {
+    "start": "2001-01",
+    "end": "2025-12"
+  },
+  "splits": {
+    "train": [
+      "2001-01",
+      "2017-12"
+    ],
+    "validation": [
+      "2018-01",
+      "2021-12"
+    ],
+    "test": [
+      "2022-01",
+      "2025-12"
+    ]
+  },
+  "grid_resolution_degrees": 0.25,
+  "calendar": "UTC",
+  "lookback_months": 6,
+  "forecast_horizon_months": 1,
+  "dry_month_threshold_mm": 100,
+  "dry_month_operator": "<",
+  "files": {
+    "precipitation": "CHIRPS (Precipitation Data) Monthly/chirps_bulanan_indonesia.nc",
+    "hotspot_points": "Hotspot/hotspot_gabungan_bersih.csv.gz",
+    "dmi": "IOD/iod_dmi_clean_monthly.csv",
+    "nino34": "NINO3.4/nino34_clean_monthly.csv",
+    "temperature": null,
+    "boundary": null
+  }
+}

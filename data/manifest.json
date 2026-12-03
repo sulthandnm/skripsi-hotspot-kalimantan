@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "dataset_version": "data-v1",
+  "period": "2001-01/2025-12 (irisan analisis)",
+  "archive": {
+    "name": "data_preprocessing_v1.zip",
+    "bytes": 50837110,
+    "sha256": "435067c2578712cb64f294a1e37d4954fae84aa3b9755e1e8b162d3e85a642ac"
+  },
+  "files": [
+    {
+      "variable": "precipitation",
+      "path": "CHIRPS (Precipitation Data) Monthly/chirps_bulanan_indonesia.nc",
+      "bytes": 31294912,
+      "sha256": "32876a04f484a383f9f5c1c99eedf907af6fe8aa05a33eefb62418b3c691f187"
+    },
+    {
+      "variable": "hotspot_points",
+      "path": "Hotspot/hotspot_gabungan_bersih.csv.gz",
+      "bytes": 20026014,
+      "sha256": "52af2df810b1bb1c63febe1dda853b3695d16029fd9848462125e1110ea9cff9"
+    },
+    {
+      "variable": "dmi",
+      "path": "IOD/iod_dmi_clean_monthly.csv",
+      "bytes": 46905,
+      "sha256": "28857f049ffc55252592d070146e99972c6031820cff4e46694fe2817ef16202"
+    },
+    {
+      "variable": "nino34",
+      "path": "NINO3.4/nino34_clean_monthly.csv",
+      "bytes": 22476,
+      "sha256": "e9b82fba2a4ba4a2df05b1282c8a9823bbcbdbb3b7d957f3d325d61db0a42b1c"
+    }
+  ]
+}

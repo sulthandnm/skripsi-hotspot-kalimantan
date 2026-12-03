@@ -1,0 +1,157 @@
+[
+  {
+    "variable": "precipitation",
+    "dimensions": {
+      "time": 300,
+      "lat": 348,
+      "lon": 924
+    },
+    "variables": {
+      "precip": {
+        "shape": [
+          300,
+          348,
+          924
+        ],
+        "dtype": "int16",
+        "units": "mm/month"
+      },
+      "time": {
+        "shape": [
+          300
+        ],
+        "dtype": "int64",
+        "units": "days since 2001-01-01 00:00:00"
+      },
+      "lat": {
+        "shape": [
+          348
+        ],
+        "dtype": "float64",
+        "units": null
+      },
+      "lon": {
+        "shape": [
+          924
+        ],
+        "dtype": "float64",
+        "units": null
+      }
+    },
+    "global_attributes": {}
+  },
+  {
+    "variable": "hotspot_points",
+    "rows": 1325242,
+    "columns": [
+      "latitude",
+      "longitude",
+      "brightness",
+      "acq_date",
+      "acq_time",
+      "satellite",
+      "confidence",
+      "frp",
+      "daynight",
+      "type",
+      "datetime_local"
+    ],
+    "types": {
+      "latitude": "float64",
+      "longitude": "float64",
+      "brightness": "float64",
+      "acq_date": "object",
+      "acq_time": "int64",
+      "satellite": "object",
+      "confidence": "int64",
+      "frp": "float64",
+      "daynight": "object",
+      "type": "int64",
+      "datetime_local": "object"
+    },
+    "missing": {
+      "latitude": 0,
+      "longitude": 0,
+      "brightness": 0,
+      "acq_date": 0,
+      "acq_time": 0,
+      "satellite": 0,
+      "confidence": 0,
+      "frp": 0,
+      "daynight": 0,
+      "type": 0,
+      "datetime_local": 0
+    },
+    "duplicates_full_row": 0,
+    "text_columns": [
+      "acq_date",
+      "satellite",
+      "daynight",
+      "datetime_local"
+    ],
+    "credential_or_email_pattern_matches": {
+      "acq_date": 0,
+      "satellite": 0,
+      "daynight": 0,
+      "datetime_local": 0
+    }
+  },
+  {
+    "variable": "dmi",
+    "rows": 1884,
+    "columns": [
+      "date",
+      "year",
+      "month",
+      "dmi"
+    ],
+    "types": {
+      "date": "object",
+      "year": "int64",
+      "month": "int64",
+      "dmi": "float64"
+    },
+    "missing": {
+      "date": 0,
+      "year": 0,
+      "month": 0,
+      "dmi": 7
+    },
+    "duplicates_full_row": 0,
+    "text_columns": [
+      "date"
+    ],
+    "credential_or_email_pattern_matches": {
+      "date": 0
+    }
+  },
+  {
+    "variable": "nino34",
+    "rows": 948,
+    "columns": [
+      "date",
+      "year",
+      "month",
+      "nino34_c"
+    ],
+    "types": {
+      "date": "object",
+      "year": "int64",
+      "month": "int64",
+      "nino34_c": "float64"
+    },
+    "missing": {
+      "date": 0,
+      "year": 0,
+      "month": 0,
+      "nino34_c": 3
+    },
+    "duplicates_full_row": 0,
+    "text_columns": [
+      "date"
+    ],
+    "credential_or_email_pattern_matches": {
+      "date": 0
+    }
+  }
+]
