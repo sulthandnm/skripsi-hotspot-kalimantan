@@ -23,6 +23,6 @@ audit_sumber.json                    # struktur dan kualitas sumber
 6. Simpan hasil di Drive dan unduh ZIP; angka model latihan bukan hasil skripsi.
 
 Template tautan (belum aktif, ganti PEMILIK dan REPOSITORI):
-`https://colab.research.google.com/github/PEMILIK/REPOSITORI/blob/main/notebooks/panduan_skripsi_colab.ipynb`
+`https://colab.research.google.com/github/sulthandnm/skripsi-hotspot-kalimantan/blob/main/notebooks/panduan_skripsi_colab.ipynb`
 
 Tidak ada upload otomatis. Repo belum ditentukan. Uji Colab langsung, autentikasi akun pengguna dan unduhan Release pengguna menunggu repo dibuat. Lihat LAPORAN_UJI.md untuk cakupan uji lokal.
